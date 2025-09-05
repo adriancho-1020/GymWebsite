@@ -22,6 +22,12 @@
   display: none;
 }
 
+.stroke-text {
+  color                    : transparent;
+  font-family              : Arial, Helvetica, sans-serif;
+  -webkit-text-stroke-width: 2px;
+  -webkit-text-stroke-color: white;
+}
 
 
 
