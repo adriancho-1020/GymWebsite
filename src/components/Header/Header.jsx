@@ -1,6 +1,5 @@
 import React from 'react'
 import './Header.css'
-import './App.css'
 import Logo from '../../assets/logo.png'
 
 const Header = () => {

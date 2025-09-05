@@ -8,11 +8,21 @@ const Hero = () => {
     <div className='hero'>
         <div className="left-h">
             <Header/>
-        </div>
-     
-        <div className="right-h">
-            Right Side
-        </div>
+            
+            {/* The beast add */}
+            <div className='the-best-ad'>
+              <div></div>
+              <span>The best fitness club in the town</span>
+            </div>
+
+            {/* Hero Heading */}
+            <div className="Hero-text">
+              
+            </div>
+
+        </div>     
+        
+        <div className="right-h">Right Side</div>
     </div>
   )
 }
