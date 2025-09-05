@@ -33,6 +33,28 @@ const Hero = () => {
               </div>
             </div>
 
+            {/* Figures */}
+            <div className='figures'>
+              <div>
+                <span>+140 </span>
+                <span>Expert Coaches</span>
+              </div>
+              <div>
+                <span>+1000 </span>
+                <span>Members joined</span>
+              </div>
+              <div>
+                <span>+50 </span>
+                <span> Fitness programs</span>
+              </div>
+            </div>
+
+            {/* Hero buttons */}
+            <div className='hero-buttons'>
+              <buttons className="btn">Get Started</buttons>
+              <buttons className="btn">Learn More</buttons>
+            </div>
+
         </div>     
         
         <div className="right-h">Right Side</div>
