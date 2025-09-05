@@ -1,9 +1,16 @@
 .header {
-  display: flex;
+  display    : flex;
   align-items: center;
 }
 
 .logo {
-  width: 10rem;
+  width : 10rem;
   height: 3rem;
+}
+
+.header-menu {
+  list-style: none;
+  display   : flex;
+  gap       : 2rem;
+  color     : white;
 }

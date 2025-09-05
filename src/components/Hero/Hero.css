@@ -1,12 +1,9 @@
 .hero {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  background-color: gray; /* Fondo SOLO para el header */
-  padding: 0px;
-  height: 60px;           /* altura fija del header */
-  width: 100%;            /* ocupa todo el ancho */
-  position: fixed;        /* se pega arriba */
-  top: 0;
-  left: 0;
+  display         : flex;
+  justify-content : space-between;  
+}
+
+.left-h {
+  padding     : 2rem;
+  padding-top : 1.5rem;
 }
